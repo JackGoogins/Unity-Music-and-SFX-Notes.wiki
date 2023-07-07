@@ -1,5 +1,5 @@
 
-$${\color{green}_MayReports_}$$ 
+$${\color{green}May Reports}$$ 
 
 ## May 29th: 
 Orientation w/ Young (and Titi)  —-> pre-log
