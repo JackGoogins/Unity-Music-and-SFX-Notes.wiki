@@ -5,7 +5,7 @@
 
   > 2- Open script you want to call the audio file
  
-  > Call Audio source variable: (example below) */
+  > 3- Call Audio source variable: (example below) */
 
 //AudioExample Script Demo
 
