@@ -8,7 +8,7 @@
  3. Call Audio source variable: (example below) 
 
 ```
-//AudioExample Script Demo
+// AudioExample Script Demo
 using System.Collections; 
 using System.Collections.Generic;
 using UnityEngine;
