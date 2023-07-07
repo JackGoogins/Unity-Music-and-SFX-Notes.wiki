@@ -2,7 +2,7 @@
 
 ### May 29th: 
 
-* Orientation w/ Young (and Titi)  —-> pre-log
+* Orientation w/ Young, Charley, Sanjeev, Yuuki, Tucker, Micah, & Titi  —-> pre-log
 
 ### May 30th:
 
@@ -24,9 +24,9 @@
 
 
 <h2 align="center">3rd / 4th Weekend:</h2>
-<p align="center">
-**(Sat)-** NextStep Cultural Experience and Street Food dinner / Music Market for Bass and Mall w/Sanjeev Yuuki Mia Anya
-</p>
+<p align="center">(Sat 3rd Morn - Evening)- NextStep Cultural Experience</p>
+<p align="center">(Sat 3rd Night)- Street Food Dinner w/ Sanjeev, Yuuki, Emma, Emily, Quinn, Anya, & Mia
+<p align="center">(Sun 4th)- Music Market for Bass and Mall Exploration w/Sanjeev, Yuuki, Mia, & Anya</p>
 
 <h1 align="center">June Reports</h1>
 
@@ -53,7 +53,9 @@
 * I apologize for how late this email is being sent. On Friday we had the opportunity to go to another expo. Before the expo we met a woman from California who expressed interest in Plato School. The inside of the first expo had a beauty and health theme. We got to try a variety of foods including mangos and a vinaigrette. We didn’t spent too long there and eventually left around noon for lunch. After lunch we headed into the environmental expo where I had a ton of fun. I was very fascinated by all of the ideas people had when it came to water, specifically when it came to cleaning water. There was a company that had a filter that would clean the water using the oxygen in the room. The device was very small and cleaned a bottle of water and ink in less than a minute. There were also new ways to clean oil from water. I look forward to this week and I’ll see you tomorrow.This is the second loop I have written for DeOther, and this is a theme that I based on a piece of music I found online. I've decided to look more into video game loops that would play in games. It seems that Nintendo has solid music and loops that are helpful in terms of coming up with ideas. Thursday I plan on looking more into chord progressions and on Wednesday I look forward to possibly talking to sound design people. I look forward to seeing you either tomorrow or Thursday (whichever one happens first).  
 
 
-<h2 align="center">June 10th / 11th Weekend: (Saturday)- Community Service Day w/ Titi | (Sunday)- Zoo w/ Titi Anya Sanjeev and Yuuki</h2>
+<h2 align="center">June 10th / 11th Weekend:</h2> 
+<p align="center">(Sat 10th)- Community Service Day w/ Titi + NextStep Program</p> 
+<p align="center">(Sun 11th)- Seoul Zoo w/ Titi, Anya, Sanjeev, & Yuuki</p>
 
 
 
@@ -109,7 +111,12 @@
 
 
 
-<h2 align="center> June 24th / 25th Weekend: (Friday Night)- Korean Punk Band Crying Nut & “Nightlife” w/ Quinn Emma Mia | (Saturday)- Baseball game foreign exchange sign up networking meet-up w/ Tucker Micah Charlie Yuna Young, desert w/ Emma Quinn Gillian | (Sunday)- Hongdaemun and rest with Anya Mia</h2>
+<h2 align="center"> June 24th / 25th Weekend:</h2>
+<p align="center">(Fri 23rd (Night-Sat Morn))- Korean Punk Band Crying Nut & “Nightlife” w/ Quinn Emma Mia</p>
+<p align="center">(Sat 24th Afternoon)-  Language Exchange sign up w/ Tucker, Yuna, Micah, & Charley  ** {Note: Will be attending every Mon. + Thurs. Evenings} **</p>
+<p align="center">(Sat 24th Evening)- Baseball Game Fundraiser + Networking Meet-Up w/ Tucker, Yuna, & Young 
+<p align="center">(Sat 24th Night)- Desert in Yeongdeungpo w/ Emma, Quinn, & Gillian</p>
+<p align="center">(Sun 25th)- Rest Day and Hongdaemun  with Anya & Mia</p>
 
 
 
@@ -140,32 +147,29 @@
 
 
 
-<h2 align="center">July 1st / 2nd Weekend: (Sat)- Aquarium and Lotteworld w/ Yuuki | (Sun) - Bowling in Itaewon w/ Sanjeev Charley Anya Mia  + Indian dinner in Itaewon w/ Sanjeev Charley Anya Mia Emma</h2>
+<h2 align="center">July 1st / 2nd Weekend:</h2>
+<p align="center">(Sat 1st)- Aquarium and Lotteworld w/ Yuuki</p>
+<p align="center">(Sun 2nd Evening)- Bowling in Itaewon w/ Sanjeev, Charley, Anya, & Mia </p>
+<p align="center">(Sun 2nd Night)- Indian Dinner in Iteawon w/ Sanjeev, Charley, Anya, Mia, & Emma</p>
 
 
 
 ### July 3rd: 
-
 
 * Today I felt well-rested and ready to hit the ground running. Our goal for this week (I believe) is to have at least one of the games ready to go in DeOther. I started off the morning by creating another loop that could be used as a second theme for the main world area. This one I made slightly more upbeat rather than the previous main theme. Eventually, I’d like to figure out a way to transition them so they loop together smoothly. I then began working on the last of Yuuki's sound effects. The plan today is to have all of his sound effects done by the end of the day so tomorrow I can finish Tucker's sound effects. The goal is to have the mini-games ready by Friday. After a lunch break with Yuna's mom, I finished mixing and exported the loop I created into Google Drive. I also added it to the visuals video template for presentations (such as the one happening tomorrow). Yuna presented what she did last week, and after getting feedback will redo it tomorrow. Myself and the other interns will also present what we have been doing tomorrow as a check-in. After Sanjeev, Tucker, Micah, Yuuki, Charley and I went over the repository and what needs to happen soon in order to reach our goal. I began to work on some more of the SFX for Yuuki's game, such as a jingle that plays if you get a royal flush, whether or not you win or lose, etc. Around 5:00 I gave myself a small break and prepared a slide show for tomorrow afternoon's presentations. When that was completed, I resumed work on the sound effects which were only poker chip sound effects. I also converted the new sound effect jingles to ogg files, turns out Garageband allows you to export the song into mp3, wav, and aiff but not ogg. In total, 25 new sound effect files have been added to the sound library.
 
 
 ### July 4th:
 
-
 * Today was a bit tedious and long thanks to the work I was doing and the weather. I started off the day by filtering through my email to see if anyone from the school messaged me. It also allows me to respond and follow up with people that I met at expos and conferences. After that I did some finishing touches on my presentation check-in. This included spell checks and adding a section where I explain how I master the tracks in Garageband. Mixing and mastering at this point of the process is the bulk of my work. While a lot of the loops are already mixed and mastered, after adding in the sound effects and background tones they needed more tweaking. I figured that this would be a good time to explain my process and reasoning behind what I am doing. When I finished the presentation it was past lunch and almost time for us to present. Therefore, I skipped lunch. To stay productive with the little amount of time I had I decided to finish up the remaining sound effects for Yuuki’s game. I was also able to complete a lot of Tucker’s effects including a roulette table sound. The last thing I accomplished was adding background sounds to the poker, roulette, and main theme loops. At this point those three loops and sound effects for roulette and poker are ready to be implemented into the game itself. Tomorrow I plan on working more on Micah’s game as well as smaller sound effects for the main/open world part of the game. 
 
 
 ### July 5th:
 
-
 * We came into the office today to find that the right side of the room had computers that didn’t work. Water appeared to have gotten into the sockets and shorted out a wire. Therefore, we couldn’t work a ton on our games for a chunk of time. After the issue was fixed I was able to finally get on the mac to get some work completed. As the maintenence people were working, I was able to create new sound effects for the car, as well as add background sounds to the car loop. I was even able to edit the loop’s audio so it sounds like it’s coming out of a car stereo system. When I was able to get on the mac, I decided to work on footsteps for the avatars. I wanted to make sure the footsteps line up exactly with the character’s movements. GarageBand allows you to do is assign audio samples to a midi keyboard. 
-
 
 ### July 6th:
 
-
 * Today marks the final day before our game is due. When Yuuki, Yuna, Micah and I got to work we were greeted by Tucker. Turns out Tucker actually spent the night in the office in order to get caught up on his game. I have a number of things to do today including finalizing Micah’s mini game sound effects. Myself and my fellow co-workers have agreed to stay late tonight in order to finalize our pieces of the game. This plan was later changed as I forgot I had a convention I was invited to tonight. While my sound effects and loops will (hopefully) be done by then, I’ll be around after in case one of the files doesn’t compile. I was able to finish up all of Tucker’s sound effects and polish up the subway loop for the game. After two meetings with Micah, it occurred to me that I would not be able to get his remaining sound effects done before I had to leave for the Cyber convention with Yuna. The convention was very fun and I got to meet a ton of people, including many employees from Naver, the owner of the Jazz club we were in, and even some people who work for Sony. After dinner, I went back to the office to complete the remaining sound effects, and edit the loop for Micah’s game. It’s around 1 am as I write this and I have a lot of work ahead of me. 
-
 
 ### July 7th: 
