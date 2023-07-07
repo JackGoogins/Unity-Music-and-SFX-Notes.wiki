@@ -1,4 +1,4 @@
-# <span style="color: blue;">May Reports</span>
+# git config --global color.status.update blue
 
 ## May 29th: 
 Orientation w/ Young (and Titi)  —-> pre-log
