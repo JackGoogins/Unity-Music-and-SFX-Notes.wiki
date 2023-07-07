@@ -7,25 +7,24 @@
  
  3. Call Audio source variable: (example below) 
 
-      ```
-      // AudioExample Script Demo
+```
+//AudioExample Script Demo
+using System.Collections; 
+using System.Collections.Generic;
+using UnityEngine;
 
-         using System.Collections; 
-         using System.Collections.Generic;
-         using UnityEngine;
+public class AudioExample : MonoBehaviour {
+	public AudioSource source;
+	public AudioClip clip;
 
-         public class AudioExample : MonoBehaviour {
-	 public AudioSource source;
-	 public AudioClip clip;
-
-	     // Update is called once per frame
-	        void Update() {
-		   if(Input.GetKeyDown(KeyCode.A)) {
-		       source.PlayOneShot(clip);
+	// Update is called once per frame
+	void Update() {
+		if(Input.GetKeyDown(KeyCode.A)) {
+			source.PlayOneShot(clip);
 		} //end if statement
-	 } //end void Update
-     } //end public class
-     ```
+	} //end void Update
+} //end public class
+```
 
 
 ## Playing Music Loops in Unity 
