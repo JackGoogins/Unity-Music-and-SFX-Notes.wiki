@@ -1,5 +1,5 @@
 
-# \textcolor{red}{red}
+\textcolor{red}{red}
 
 ## May 29th: 
 Orientation w/ Young (and Titi)  —-> pre-log
