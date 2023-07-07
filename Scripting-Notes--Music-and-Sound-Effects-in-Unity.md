@@ -1,0 +1,38 @@
+
+
+## Playing sound effects in Unity Games 
+  > 1- Add audio source to game object 
+  > 2- Open script you want to call the audio file 
+  > Call Audio source variable: (example below) */
+
+//AudioExample Script Demo
+
+using System.Collections; 
+using System.Collections.Generic;
+using UnityEngine;
+
+public class AudioExample : MonoBehaviour {
+	public AudioSource source;
+	public AudioClip clip;
+
+	// Update is called once per frame
+	void Update() {
+		if(Input.GetKeyDown(KeyCode.A)) {
+			source.PlayOneShot(clip);
+		} //end if statement
+	} //end void Update
+} //end public class
+
+
+
+/* Playing Music Loops in Unity 
+  Notes on saving audio between scenes (for scene transitions)
+    1- right click project pannel --> import assest ---> import audio you want
+    2- Create new GameObject (set position to 0,0,0 --> rename object)
+    3- Add new component --> Audio Source
+    4- Add music track to AudioClip slot in Audio Source (in GameObject) 
+        4a- ensure spatial blend is all the way down to 0 (2D sound for same volume level regardless of where you travel)
+        4b- Make sure "Loop" and "Play on Awake" are selected and enabled
+    5- 
+  
+*/
