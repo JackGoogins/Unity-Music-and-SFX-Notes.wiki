@@ -8,7 +8,7 @@
  
      3. Call Audio source variable: (example below) 
 
-     '''
+ ```
             // Script #1: AudioExample Script 
             using System.Collections; 
             using System.Collections.Generic;
@@ -26,7 +26,7 @@
 		         } //end if statement
 	            } //end void Update
          } //end public class
-     '''
+```
 
 
 ## Playing Music Loops in Unity 
