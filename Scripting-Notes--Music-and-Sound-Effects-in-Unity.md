@@ -9,6 +9,7 @@
 
 ```
 // Script #1: AudioExample Script 
+<code style ="color : aqua">TESTE</code>
 using System.Collections; 
 using System.Collections.Generic;
 using UnityEngine;
