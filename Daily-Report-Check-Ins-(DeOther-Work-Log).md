@@ -24,7 +24,7 @@ Orientation w/ Young (and Titi)  —-> pre-log
 
 <h3 align="center">3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h3>
 
-<h1 align="center">3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h1>
+<h1 align="center">June Reports</h1>
 
 ## June 5th Check-In:
 
@@ -176,43 +176,35 @@ June 30th:
 
 Today I felt the best I’ve felt in weeks. The medicine I am taking has kicked in and I’m starting to feel like myself again. I started the day off by working on a test “visual” for one of the loops I created in case I have to present my loops again to anyone. It will give them something to look at instead of a blank screen. After that I began a loop that I ended up scatching and deleting due to the fact I didn’t think it was good for the game. During lunch Yuuki and I had a conversation about his game. It looks like he will have to implement his sound effects I have into Unity himself. In order to help him out, I took the sound bites of cards that I had and exported them to different files. Unity takes mp3, wav, aif, and ogg files, so I exported each sound that way. I then sorted the 52 files into four folders with the file type so they’re easy to find. I also took Yuuki’s loop I created and implemented casino background noises. It seems that his game will be done (possibly) first, therefore my focus will be on his game for the next bit of time. After the team meeting today, we have more of a straightforward vision for the next few weeks. I also have a number of tasks to prepare for next week, including mixing the ambient effects into the loops. I was able to edit Yuuki’’s loops using Adobe Audition, allowing me to put the ambient noise into the song. After some feedback from him, I was able to export three tracks to the different file types (with background noise, without background noise, just background noise). Monday I will begin working on Tucker’s loops and sound effects. I decided to break each day down next week to work on each game. This will hopefully allow me to be more productive and get things the developers need done efficently/quickly. Finally, I made visuals for the loops I created so you can see where I'd ideally like the music to go.
 
-
-**July 1st / 2nd Weekend**
-Sat- Aquarium and Lotteworld w/ Yuuki, Sun - Bowling w/ Sanjeev Charley Anya Mia (Itaewon) + Indian dinner w/ Sanjeev Charley Anya Mia Emma
-
-
-July 3rd: 
-
-
-Today I felt well-rested and ready to hit the ground running. Our goal for this week (I believe) is to have at least one of the games ready to go in DeOther. I started off the morning by creating another loop that could be used as a second theme for the main world area. This one I made slightly more upbeat rather than the previous main theme. Eventually, I’d like to figure out a way to transition them so they loop together smoothly. I then began working on the last of Yuuki's sound effects. The plan today is to have all of his sound effects done by the end of the day so tomorrow I can finish Tucker's sound effects. The goal is to have the mini-games ready by Friday.
-
-
-After a lunch break with Yuna's mom, I finished mixing and exported the loop I created into Google Drive. I also added it to the visuals video template for presentations (such as the one happening tomorrow). Yuna presented what she did last week, and after getting feedback will redo it tomorrow. Myself and the other interns will also present what we have been doing tomorrow as a check-in. After Sanjeev, Tucker, Micah, Yuuki, Charley and I went over the repository and what needs to happen soon in order to reach our goal. I began to work on some more of the SFX for Yuuki's game, such as a jingle that plays if you get a royal flush, whether or not you win or lose, etc. Around 5:00 I gave myself a small break and prepared a slide show for tomorrow afternoon's presentations. When that was completed, I resumed work on the sound effects which were only poker chip sound effects. I also converted the new sound effect jingles to ogg files, turns out Garageband allows you to export the song into mp3, wav, and aiff but not ogg. In total, 25 new sound effect files have been added to the sound library.
-
-
-July 4th:
-
-
-Today was a bit tedious and long thanks to the work I was doing and the weather. I started off the day by filtering through my email to see if anyone from the school messaged me. It also allows me to respond and follow up with people that I met at expos and conferences. After that I did some finishing touches on my presentation check-in. This included spell checks and adding a section where I explain how I master the tracks in Garageband. Mixing and mastering at this point of the process is the bulk of my work. While a lot of the loops are already mixed and mastered, after adding in the sound effects and background tones they needed more tweaking. I figured that this would be a good time to explain my process and reasoning behind what I am doing. When I finished the presentation it was past lunch and almost time for us to present. Therefore, I skipped lunch. To stay productive with the little amount of time I had I decided to finish up the remaining sound effects for Yuuki’s game. I was also able to complete a lot of Tucker’s effects including a roulette table sound. The last thing I accomplished was adding background sounds to the poker, roulette, and main theme loops. At this point those three loops and sound effects for roulette and poker are ready to be implemented into the game itself. Tomorrow I plan on working more on Micah’s game as well as smaller sound effects for the main/open world part of the game. 
-
-
-June 5th:
-
-
-We came into the office today to find that the right side of the room had computers that didn’t work. Water appeared to have gotten into the sockets and shorted out a wire. Therefore, we couldn’t work a ton on our games for a chunk of time. After the issue was fixed I was able to finally get on the mac to get some work completed. As the maintenence people were working, I was able to create new sound effects for the car, as well as add background sounds to the car loop. I was even able to edit the loop’s audio so it sounds like it’s coming out of a car stereo system. When I was able to get on the mac, I decided to work on footsteps for the avatars. I wanted to make sure the footsteps line up exactly with the character’s movements. GarageBand allows you to do is assign audio samples to a midi keyboard. 
+<h3 align="center">July 1st / 2nd Weekend: (Sat)- Aquarium and Lotteworld w/ Yuuki, (Sun) - Bowling w/ Sanjeev Charley Anya Mia (Itaewon) + Indian dinner w/ Sanjeev Charley Anya Mia Emma</h3>
 
 
 
 
+## July 3rd: 
 
 
-July 6th:
+* Today I felt well-rested and ready to hit the ground running. Our goal for this week (I believe) is to have at least one of the games ready to go in DeOther. I started off the morning by creating another loop that could be used as a second theme for the main world area. This one I made slightly more upbeat rather than the previous main theme. Eventually, I’d like to figure out a way to transition them so they loop together smoothly. I then began working on the last of Yuuki's sound effects. The plan today is to have all of his sound effects done by the end of the day so tomorrow I can finish Tucker's sound effects. The goal is to have the mini-games ready by Friday. After a lunch break with Yuna's mom, I finished mixing and exported the loop I created into Google Drive. I also added it to the visuals video template for presentations (such as the one happening tomorrow). Yuna presented what she did last week, and after getting feedback will redo it tomorrow. Myself and the other interns will also present what we have been doing tomorrow as a check-in. After Sanjeev, Tucker, Micah, Yuuki, Charley and I went over the repository and what needs to happen soon in order to reach our goal. I began to work on some more of the SFX for Yuuki's game, such as a jingle that plays if you get a royal flush, whether or not you win or lose, etc. Around 5:00 I gave myself a small break and prepared a slide show for tomorrow afternoon's presentations. When that was completed, I resumed work on the sound effects which were only poker chip sound effects. I also converted the new sound effect jingles to ogg files, turns out Garageband allows you to export the song into mp3, wav, and aiff but not ogg. In total, 25 new sound effect files have been added to the sound library.
 
 
-Today marks the final day before our game is due. When Yuuki, Yuna, Micah and I got to work we were greeted by Tucker. Turns out Tucker actually spent the night in the office in order to get caught up on his game. I have a number of things to do today including finalizing Micah’s mini game sound effects. Myself and my fellow co-workers have agreed to stay late tonight in order to finalize our pieces of the game. This plan was later changed as I forgot I had a convention I was invited to tonight. While my sound effects and loops will (hopefully) be done by then, I’ll be around after in case one of the files doesn’t compile. I was able to finish up all of Tucker’s sound effects and polish up the subway loop for the game. After two meetings with Micah, it occurred to me that I would not be able to get his remaining sound effects done before I had to leave for the Cyber convention with Yuna. The convention was very fun and I got to meet a ton of people, including many employees from Naver, the owner of the Jazz club we were in, and even some people who work for Sony. After dinner, I went back to the office to complete the remaining sound effects, and edit the loop for Micah’s game. It’s around 1 am as I write this and I have a lot of work ahead of me. 
+## July 4th:
 
 
-July 7th: 
+* Today was a bit tedious and long thanks to the work I was doing and the weather. I started off the day by filtering through my email to see if anyone from the school messaged me. It also allows me to respond and follow up with people that I met at expos and conferences. After that I did some finishing touches on my presentation check-in. This included spell checks and adding a section where I explain how I master the tracks in Garageband. Mixing and mastering at this point of the process is the bulk of my work. While a lot of the loops are already mixed and mastered, after adding in the sound effects and background tones they needed more tweaking. I figured that this would be a good time to explain my process and reasoning behind what I am doing. When I finished the presentation it was past lunch and almost time for us to present. Therefore, I skipped lunch. To stay productive with the little amount of time I had I decided to finish up the remaining sound effects for Yuuki’s game. I was also able to complete a lot of Tucker’s effects including a roulette table sound. The last thing I accomplished was adding background sounds to the poker, roulette, and main theme loops. At this point those three loops and sound effects for roulette and poker are ready to be implemented into the game itself. Tomorrow I plan on working more on Micah’s game as well as smaller sound effects for the main/open world part of the game. 
 
 
-I am exhausted from last night, as we got back home at 2 am. 8 hours later, I am back and feeling a little more refreshed than I was when I left. On a side note, this building is a bit terrifying when all of the lights are turned off. It was nice coming back to a friendly-looking, brightly lit building.
+## June 5th:
+
+
+* We came into the office today to find that the right side of the room had computers that didn’t work. Water appeared to have gotten into the sockets and shorted out a wire. Therefore, we couldn’t work a ton on our games for a chunk of time. After the issue was fixed I was able to finally get on the mac to get some work completed. As the maintenence people were working, I was able to create new sound effects for the car, as well as add background sounds to the car loop. I was even able to edit the loop’s audio so it sounds like it’s coming out of a car stereo system. When I was able to get on the mac, I decided to work on footsteps for the avatars. I wanted to make sure the footsteps line up exactly with the character’s movements. GarageBand allows you to do is assign audio samples to a midi keyboard. 
+
+
+## July 6th:
+
+
+* Today marks the final day before our game is due. When Yuuki, Yuna, Micah and I got to work we were greeted by Tucker. Turns out Tucker actually spent the night in the office in order to get caught up on his game. I have a number of things to do today including finalizing Micah’s mini game sound effects. Myself and my fellow co-workers have agreed to stay late tonight in order to finalize our pieces of the game. This plan was later changed as I forgot I had a convention I was invited to tonight. While my sound effects and loops will (hopefully) be done by then, I’ll be around after in case one of the files doesn’t compile. I was able to finish up all of Tucker’s sound effects and polish up the subway loop for the game. After two meetings with Micah, it occurred to me that I would not be able to get his remaining sound effects done before I had to leave for the Cyber convention with Yuna. The convention was very fun and I got to meet a ton of people, including many employees from Naver, the owner of the Jazz club we were in, and even some people who work for Sony. After dinner, I went back to the office to complete the remaining sound effects, and edit the loop for Micah’s game. It’s around 1 am as I write this and I have a lot of work ahead of me. 
+
+
+## July 7th: 
+
+* I am exhausted from last night, as we got back home at 2 am. 8 hours later, I am back and feeling a little more refreshed than I was when I left. On a side note, this building is a bit terrifying when all of the lights are turned off. It was nice coming back to a friendly-looking, brightly lit building.
