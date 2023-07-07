@@ -23,7 +23,8 @@
 
 
 
-<h2 align="center">3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h2>
+<h2 align="center">3rd / 4th Weekend:</h2>
+<h3 align="center">NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h3>
 
 
 <h1 align="center">June Reports</h1>
