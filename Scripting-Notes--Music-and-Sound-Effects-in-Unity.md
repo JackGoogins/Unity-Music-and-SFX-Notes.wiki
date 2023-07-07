@@ -27,14 +27,14 @@ public class AudioExample : MonoBehaviour {
 
 
 
-/* Playing Music Loops in Unity 
-  Notes on saving audio between scenes (for scene transitions)
-    1- right click project pannel --> import assest ---> import audio you want
-    2- Create new GameObject (set position to 0,0,0 --> rename object)
-    3- Add new component --> Audio Source
-    4- Add music track to AudioClip slot in Audio Source (in GameObject) 
-        4a- ensure spatial blend is all the way down to 0 (2D sound for same volume level regardless of where you travel)
-        4b- Make sure "Loop" and "Play on Awake" are selected and enabled
-    5- 
+## Playing Music Loops in Unity 
+* Saving audio between scenes (for scene transitions)
+    1. right click project pannel --> import assest ---> import audio you want
+    2. Create new GameObject (set position to 0,0,0 --> rename object)
+    3. Add new component --> Audio Source
+    4. Add music track to AudioClip slot in Audio Source (in GameObject) 
+      - ensure spatial blend is all the way down to 0 (2D sound for same volume level regardless of where you travel)
+      - Make sure "Loop" and "Play on Awake" are selected and enabled
+    5.
   
 */
