@@ -27,8 +27,7 @@ Today I had the opportunity to go to the NextRise conference with my colleagues.
 
 ```diff
 - 3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // 
-- Music Market and Mall / Bass weekend 
-- (Sanjeev Yuuki Mia Anya)
+- Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)
 ```
 June 5th Check-In:
 
