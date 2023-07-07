@@ -1,5 +1,5 @@
 
-$${color{blue}May}$$ 
+$${\color{blue}May}$$ 
 
 ## May 29th: 
 Orientation w/ Young (and Titi)  —-> pre-log
