@@ -50,7 +50,7 @@ Orientation w/ Young (and Titi)  —-> pre-log
 * I apologize for how late this email is being sent. On Friday we had the opportunity to go to another expo. Before the expo we met a woman from California who expressed interest in Plato School. The inside of the first expo had a beauty and health theme. We got to try a variety of foods including mangos and a vinaigrette. We didn’t spent too long there and eventually left around noon for lunch. After lunch we headed into the environmental expo where I had a ton of fun. I was very fascinated by all of the ideas people had when it came to water, specifically when it came to cleaning water. There was a company that had a filter that would clean the water using the oxygen in the room. The device was very small and cleaned a bottle of water and ink in less than a minute. There were also new ways to clean oil from water. I look forward to this week and I’ll see you tomorrow.This is the second loop I have written for DeOther, and this is a theme that I based on a piece of music I found online. I've decided to look more into video game loops that would play in games. It seems that Nintendo has solid music and loops that are helpful in terms of coming up with ideas. Thursday I plan on looking more into chord progressions and on Wednesday I look forward to possibly talking to sound design people. I look forward to seeing you either tomorrow or Thursday (whichever one happens first).  
 
 
-<h3 align="center>June 10th / 11th Weekend: (Saturday)- Community Service Day w/ Titi | (Sunday)- Zoo w/ Titi Anya Sanjeev and Yuuki</h3>
+<h3 align="center">June 10th / 11th Weekend: (Saturday)- Community Service Day w/ Titi | (Sunday)- Zoo w/ Titi Anya Sanjeev and Yuuki</h3>
 
 
 
