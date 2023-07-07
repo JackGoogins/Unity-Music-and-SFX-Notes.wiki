@@ -25,12 +25,6 @@ Orientation w/ Young (and Titi)  —-> pre-log
 <h3 align="center">3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h3>
 
 
-
-
-
-
-
-
 <h1 align="center">June Reports</h1>
 
 
@@ -75,7 +69,7 @@ Orientation w/ Young (and Titi)  —-> pre-log
 
 ## June 15th Check-In: 
 
-* 
+* Today I continued working on loops that could be used somewhere in the DeOther Universe. I'm beginning to try different styles, but also attempting to use ambient tones to sort of "drive" the loops forward. Part of the inspiration for  today's loop came from soundtracks I heard other Metaverse companies playing yesterday. Additionally, some more inspiration came when listening to a band called M83. Last night I decided to take a short walk and chose to listen to them instead of my usual rock and roll (much easier on the ears). I noticed that often times they use an arpeggiator to set up the tempo of a song vs just drums. They also use space to their advantage, which at times gives the song intensity as well as spots other instruments can bleed through. I also got the opportunity to speak to Yuuki, who is currently working on a regular poker game. While meeting I was able to grasp a better understanding of what he needed for sound and music for his mini-game. I now have ideas on what to create for small jingles and SFX. After lunch, we were introduced to Taehee Kim, who is a Business Development Manager and a representative from Xsolla. She informed us about what the business of NFTs looked like, and Kent helped prove that our business is not a scam. Prior to coming to Korea, I didn't have much interest in NFTs due to the fact that I wasn't exposed to them as much. While it was something that came up from time to time in discussions, it wasn't something that I was 100% focused on. Every day I learn a little bit more about them and why they are actually an important asset to keep in mind. Micah later presented his custom card game to us, which was an incredibly clever game. Our professor Jonathan was also at the office visiting us to check out our workplace/work. I got a little more insight into sound ideas for Micah's mini-game which I'll implement soon. Finally, I completed my first draft that I am calling an official track for the game. My peers have said it is the best loop I've written so far and look forward to putting it somewhere in the game (more than likely the main title). Jonathan himself even commented and said it was fantastic and asked for a copy. I am looking forward to our trip tomorrow. See you in the morning!
 
 ## June 16th (Friday): WEEKEND TRIP W/ KENT 
 
