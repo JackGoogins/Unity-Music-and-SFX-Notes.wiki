@@ -1,6 +1,6 @@
-<p align="center">
-#May Reports 
-<p>
+
+# May Reports 
+
 ### May 29th: Orientation w/ Young (and Titi)  —-> pre-log
 
 ### May 30th:
