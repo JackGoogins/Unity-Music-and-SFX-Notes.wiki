@@ -1,4 +1,4 @@
-# git config --global color.status.update blue
+git config --global color.status.update blue
 
 ## May 29th: 
 Orientation w/ Young (and Titi)  —-> pre-log
