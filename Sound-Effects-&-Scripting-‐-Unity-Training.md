@@ -1,4 +1,4 @@
-* _Unity Version - 5.55 (asset download required_
+* **_Unity Version - 5.55 (asset download required)_**
 
 Unity Sample/Demo Scene: 
 Sample assests imported —-> prototyping —> prefabs (floor selection) —-> directional light 
