@@ -1,8 +1,8 @@
-## ** May **
+## May
 
-May 29th: Orientation w/ Young (and Titi)  —-> pre-log
+### May 29th: Orientation w/ Young (and Titi)  —-> pre-log
 
-May 30th:
+### May 30th:
 
 On Monday (our first day working) I had the privilege to attend a concert to promote Plato School. Upon our arrival we were greeted very kindly by Yuna (at the subway station), and then by Carol who welcomed us with open arms. I was very excited to meet you in person. I was a little nervous about the first day, but those worries soon went away as soon as we met everyone. The groups job was to help the other staff and interns set up banners for the concert, then help greet and direct guests to their seats. The concert was incredible every musician and group was extremely talented. I also enjoyed meeting some of the guests at the end of the night and having a meal with the company. It was a ton of fun and made getting to know some of the staff easier.
 
