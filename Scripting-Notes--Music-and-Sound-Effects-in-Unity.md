@@ -8,7 +8,7 @@
  
  3. Call Audio source variable: (example below) 
 
-```
+
 // Script #1: AudioExample Script 
 <span style='color: blue;'>using</span> System.Collections; 
 using System.Collections.Generic;
@@ -25,7 +25,7 @@ public class AudioExample : MonoBehaviour {
 		} //end if statement
 	} //end void Update
 } //end public class
-```
+
 
 
 ## Playing Music Loops in Unity 
