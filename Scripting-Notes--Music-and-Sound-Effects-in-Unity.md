@@ -3,7 +3,7 @@
 ## Playing sound effects in Unity Games 
  1. Add audio source to game object 
 
-<code style ="color : aqua">TESTE</code>
+$${\color{red}Open}$$
  2. Open script you want to call the audio file
  
  3. Call Audio source variable: (example below) 
