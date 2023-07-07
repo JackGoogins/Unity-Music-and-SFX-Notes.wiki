@@ -1,14 +1,14 @@
 <h1 align="center">May Reports</h1>
 
-### May 29th: 
+## May 29th: 
 Orientation w/ Young (and Titi)  —-> pre-log
 
-### May 30th:
+## May 30th:
 
-On Monday (our first day working) I had the privilege to attend a concert to promote Plato School. Upon our arrival we were greeted very kindly by Yuna (at the subway station), and then by Carol who welcomed us with open arms. I was very excited to meet you in person. I was a little nervous about the first day, but those worries soon went away as soon as we met everyone. The groups job was to help the other staff and interns set up banners for the concert, then help greet and direct guests to their seats. The concert was incredible every musician and group was extremely talented. I also enjoyed meeting some of the guests at the end of the night and having a meal with the company. It was a ton of fun and made getting to know some of the staff easier.
+* On Monday (our first day working) I had the privilege to attend a concert to promote Plato School. Upon our arrival we were greeted very kindly by Yuna (at the subway station), and then by Carol who welcomed us with open arms. I was very excited to meet you in person. I was a little nervous about the first day, but those worries soon went away as soon as we met everyone. The groups job was to help the other staff and interns set up banners for the concert, then help greet and direct guests to their seats. The concert was incredible every musician and group was extremely talented. I also enjoyed meeting some of the guests at the end of the night and having a meal with the company. It was a ton of fun and made getting to know some of the staff easier.
 
 
-### May 31st:
+## May 31st:
 
 
 Today we got to discuss more in-depth what Miliverse, De-Other, and Plato School are doing and how they intertwine with each other. I’m very excited to work on whatever projects are coming my way, as they all sound interesting. We also got to know each other a little better when doing orientation and introductions, which was cool as we know each others hobbies (more personable). The group in the morning also learned a new word/phrase  아침을 먹다, meaning eat breakfast. I had no idea how cool our campus/work area was and the walk with Yuna was a insightful and very helpful. I can tell this is going to be a very tight knit team and I’m very honored to have the privilege and chance to be a part of it. I’m looking forward to our first Expo tomorrow where I’ll get a chance to meet more people. See you tomorrow!
@@ -21,15 +21,15 @@ Today was another fantastic day. Myself, Yuuki, Sanjeev, Micha, Charley, and Tuc
 
 Today also marks my first day going to a game expo. While Champlain is a gaming school, I have never been able to attend the popular convention/expo Paxx. I had a lot of fun trying out different games and platforms. It was also intriguing to hear the backgrounds and stories about the inspirations companies had for the games. Some companies such as Newcore Games gave myself and other team members advice. Rob (who Sanjeev and I talked to for a while) gave advice on how to work effectively and efficiently in teams when programming. Other companies like Playio took some interest in Mikiverse and De-Other , as their services do not have a category for Metaverse games yet. I loved seeing the artwork in the games and how creative the ideas were. I have a huge respect for Indie games, and I felt like I had a chance to connect with many people in a way I might not have been able to at bigger conventions. Based on hearing some soundtracks and SFX in games, I have a few ideas I could potentially do to help enhance our project. I look forward to the conference tomorrow and for the future ahead of us. Thank you and see you tomorrow.
 
-### June 2nd:
+## June 2nd:
 
 Today I had the opportunity to go to the NextRise conference with my colleagues. The conference was massive and filled with booths, demos, keynote speakers, and companies that would spark anyone's interest. There was something there for everyone. It was overwhelming at first as there were so many cool things to see and do that I did not know where to start. I was able to speak to many people and expand my knowledge on many different subjects. For example, I learned about a company that offers services and hardware designed around 3D modeling. The company is called LUXOLIS and I had a wonderful conversation with a man named Oybekjon. It is mobile-friendly but only works with iOS at the moment with newer iPhones. Users are able to scan any interior or exterior of a building to create a fantastic 3D model of buildings, cars, humans, and anything else you can think of. I spoke to them about De-Other and they informed me that their company is starting to become very popular in the Metaverse business. He said that their software was great for Metaverse companies, as their scans and models help save time when creating real-life objects. It also has no limit on how big or small the object is and thanks to its' algorithm the file will not be enormous. Additionally, the model files are able to be converted in many ways and will allow them to be exported to other platforms such as Unity with no issues at all. They took an interest in our company and said they can send us sample models to try out if we like them, so please reach out so we can meet.  NextRise also had a few unexpected surprises in terms of content. I was happy to have a change of heart when it came to AI and music, as many of the companies there were using AI to not take away from talent but to help users learn. There was a big eco/sustainability portion that I was not expecting to see, relating heavily to things such as batteries and circuits (which are things I feel like people ignore and forget to add to our carbon footprint). The open-mindedness of all of the companies and their creativity made this event extremely fun. In fact, some of us (including myself) wish we had gone the two days so that we could have explored more and maybe seen more of the speakers and demos. Thank you once again for the incredible opportunity today and I look forward to seeing you Monday. 
 
 <h3 align="center">3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h3>
 
+<h1 align="center">3rd / 4th Weekend: NextStep Cultural Experience and Street Food dinner // Music Market and Mall / Bass weekend (Sanjeev Yuuki Mia Anya)</h1>
 
-
-June 5th Check-In:
+## June 5th Check-In:
 
 Today was an extremely productive day in the office. I attempted to run Unity on my machine again, which required me to redownload the source code for De-Other. I spent most of the morning creating a guide on Google Docs, which can be used to help create sounds on Unity. The guide includes how to use different components that Unity has to offer and only to find out that it was completely out of storage. While it was frustrating, I knew that I could overcome the challenge. Therefore, I looked at my laptop and realized I had enough memory and space to download the files. Sanjeev was kind enough to allow me to join him at his workstation where I was able to try De-Other and jot down some ideas/notes for sound effects, soundtracks, and things of that nature. In the morning I’ll look up how to wipe a Mac mini as well as consult my father, who used to Work for Apple for many years. During lunch, I also messaged Eastern to consult the president/agent about my hometown in Andong. 
 
