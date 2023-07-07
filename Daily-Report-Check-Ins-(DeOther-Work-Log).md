@@ -1,7 +1,6 @@
 
-# May Reports 
+# _May Reports_ 
 
-*/ 
 ### May 29th: Orientation w/ Young (and Titi)  —-> pre-log
 
 ### May 30th:
@@ -14,7 +13,6 @@ On Monday (our first day working) I had the privilege to attend a concert to pro
 
 Today we got to discuss more in-depth what Miliverse, De-Other, and Plato School are doing and how they intertwine with each other. I’m very excited to work on whatever projects are coming my way, as they all sound interesting. We also got to know each other a little better when doing orientation and introductions, which was cool as we know each others hobbies (more personable). The group in the morning also learned a new word/phrase  아침을 먹다, meaning eat breakfast. I had no idea how cool our campus/work area was and the walk with Yuna was a insightful and very helpful. I can tell this is going to be a very tight knit team and I’m very honored to have the privilege and chance to be a part of it. I’m looking forward to our first Expo tomorrow where I’ll get a chance to meet more people. See you tomorrow!
 
-*/ 
 
 ### June 1st:
 
