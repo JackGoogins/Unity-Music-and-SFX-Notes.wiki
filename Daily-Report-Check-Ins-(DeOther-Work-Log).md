@@ -1,7 +1,7 @@
 
 # May Reports 
 
-*/
+*/ 
 ### May 29th: Orientation w/ Young (and Titi)  —-> pre-log
 
 ### May 30th:
@@ -33,6 +33,7 @@ June 5th Check-In:
 
 Today was an extremely productive day in the office. I attempted to run Unity on my machine again, which required me to redownload the source code for De-Other. I spent most of the morning creating a guide on Google Docs, which can be used to help create sounds on Unity. The guide includes how to use different components that Unity has to offer and only to find out that it was completely out of storage. While it was frustrating, I knew that I could overcome the challenge. Therefore, I looked at my laptop and realized I had enough memory and space to download the files. Sanjeev was kind enough to allow me to join him at his workstation where I was able to try De-Other and jot down some ideas/notes for sound effects, soundtracks, and things of that nature. In the morning I’ll look up how to wipe a Mac mini as well as consult my father, who used to Work for Apple for many years. During lunch, I also messaged Eastern to consult the president/agent about my hometown in Andong. 
 
+/*
 
 The concert tonight was a ton of fun. I was floored and in awe at how amazing each choir was. My favorite traditional Korean song is Aririang. I also loved hearing the Parting Glass, which reminded me of the time I spent in Ireland.  It always amazes me how music and art (no matter what language it is) bring people together. There is always a feeling and power behind words and Melodies that can get thousands of people together. I look forward to experiencing more music during my time in Seoul. 
 
