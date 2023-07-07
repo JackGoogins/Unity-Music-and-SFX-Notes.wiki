@@ -25,7 +25,7 @@
 			 source.PlayOneShot(clip);
 		         } //end if statement
 	            } //end void Update
-         } //end public class
+            } //end public class
 ```
 
 
@@ -40,15 +40,15 @@
 5. If you want to keep audio between scene:
 
 ```
-//Script #2: DontDestroyAudio
+            //Script #2: DontDestroyAudio
 
-  using System.Collections; 
-  using System.Collections.Generic;
-  using UnityEngine;
+           using System.Collections; 
+           using System.Collections.Generic;
+           using UnityEngine;
 
-  public class AudioExample : MonoBehaviour {
-    void Awake() {
-        DontDestroyOnLoad(transform.gameObject);
-    }
-  }
+           public class AudioExample : MonoBehaviour {
+                void Awake() {
+                    DontDestroyOnLoad(transform.gameObject);
+                }
+           }
 ```
