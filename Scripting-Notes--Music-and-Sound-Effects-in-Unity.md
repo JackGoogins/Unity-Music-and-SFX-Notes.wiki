@@ -1,11 +1,11 @@
 
 
 ## Playing sound effects in Unity Games 
-  > 1- Add audio source to game object 
+ 1. Add audio source to game object 
 
-  > 2- Open script you want to call the audio file
+ 2. Open script you want to call the audio file
  
-  > 3- Call Audio source variable: (example below) */
+ 3. Call Audio source variable: (example below) 
 
 //AudioExample Script Demo
 
