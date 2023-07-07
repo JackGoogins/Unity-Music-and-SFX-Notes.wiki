@@ -26,7 +26,13 @@ Orientation w/ Young (and Titi)  —-> pre-log
 
 
 
+
+
+
+
+
 <h1 align="center">June Reports</h1>
+
 
 
 ## June 5th Check-In:
@@ -155,7 +161,7 @@ Orientation w/ Young (and Titi)  —-> pre-log
 * Today was a bit tedious and long thanks to the work I was doing and the weather. I started off the day by filtering through my email to see if anyone from the school messaged me. It also allows me to respond and follow up with people that I met at expos and conferences. After that I did some finishing touches on my presentation check-in. This included spell checks and adding a section where I explain how I master the tracks in Garageband. Mixing and mastering at this point of the process is the bulk of my work. While a lot of the loops are already mixed and mastered, after adding in the sound effects and background tones they needed more tweaking. I figured that this would be a good time to explain my process and reasoning behind what I am doing. When I finished the presentation it was past lunch and almost time for us to present. Therefore, I skipped lunch. To stay productive with the little amount of time I had I decided to finish up the remaining sound effects for Yuuki’s game. I was also able to complete a lot of Tucker’s effects including a roulette table sound. The last thing I accomplished was adding background sounds to the poker, roulette, and main theme loops. At this point those three loops and sound effects for roulette and poker are ready to be implemented into the game itself. Tomorrow I plan on working more on Micah’s game as well as smaller sound effects for the main/open world part of the game. 
 
 
-## June 5th:
+## July 5th:
 
 
 * We came into the office today to find that the right side of the room had computers that didn’t work. Water appeared to have gotten into the sockets and shorted out a wire. Therefore, we couldn’t work a ton on our games for a chunk of time. After the issue was fixed I was able to finally get on the mac to get some work completed. As the maintenence people were working, I was able to create new sound effects for the car, as well as add background sounds to the car loop. I was even able to edit the loop’s audio so it sounds like it’s coming out of a car stereo system. When I was able to get on the mac, I decided to work on footsteps for the avatars. I wanted to make sure the footsteps line up exactly with the character’s movements. GarageBand allows you to do is assign audio samples to a midi keyboard. 
