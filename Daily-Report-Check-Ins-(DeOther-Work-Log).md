@@ -179,7 +179,7 @@
 
 <h3 align="center">July 8th / 9th Weekend:</h3>
 <p align="center">(Sat 8th)- Culture Experience #2 w/ Nexstep Group (DMZ, Hyundai, Hongdae)</p>
-<p align="center">(Sat 8th Evening)- Dinner in Hongdae / exploring w/ Anya</p>
+<p align="center">(Sat 8th Evening)- Dinner in Hongdae & exploring w/ Anya</p>
 <p align="center">(Sun 9th)- Movie w/ Sanjeev, Yuukki, and Yuna</p>
 
 ### July 10th
