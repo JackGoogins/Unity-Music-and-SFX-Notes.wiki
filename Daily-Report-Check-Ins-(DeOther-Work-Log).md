@@ -174,3 +174,17 @@
 * Today marks the final day before our game is due. When Yuuki, Yuna, Mica,h and I got to work we were greeted by Tucker. Turns out Tucker spent the night in the office to get caught up on his game. I have several things to do today including finalizing Micah’s mini-game sound effects. If and my co-workers have agreed to stay late tonight to finalize our pieces of the game. This plan was later changed as I forgot I had a convention I was invited to tonight. While my sound effects and loops will (hopefully) be done by then, I’ll be around after in case one of the files doesn’t compile. I was able to finish up all of Tucker’s sound effects and polish up the subway loop for the game. After two meetings with Micah, it occurred to me that I would not be able to get his remaining sound effects done before I had to leave for the Cyber convention with Yuna. The convention was very fun and I got to meet a ton of people, including many employees from Naver, the owner of the Jazz club we were in, and even some people who work for Sony. After dinner, I went back to the office to complete the remaining sound effects and edit the loop for Micah’s game. It’s around 1 am as I write this and I have a lot of work ahead of me. 
 
 ### July 7th: 
+
+* I am exhausted from last night, as we got back home at 2 am. 8 hours later, I am back and feeling a little more refreshed than I was when I left. On a side note, this building is a bit terrifying when all of the lights are turned off. It was nice coming back to a friendly-looking, brightly lit building. I spent today finishing up the remaining sound effects and attempting to get the repository to work on my laptop. I wasn’t originally going to be on Unity, but due to time, I will be using Unity to implement sound effects and loops. This will help us save time and while it’s not difficult to program SFX and music, I don’t have a ton else to do at the moment. Sadly, Unity once again didn’t work on my laptop. It caused my laptop to crash multiple times and overhead. On Monday, I plan on downloading Unity onto my Mac so I can work on it then. Until then, I’ll continue mastering and mixing the tracks. 
+
+<h3 align="center">July 8th / 9th Weekend:</h3>
+<p align="center">(Sat 8th)- Culture Experience #2 w/ Nexstep Group (DMZ, Hyundai, Hongdae)</p>
+<p align="center">(Sat 8th Evening)- Dinner in Hongdae / exploring w/ Anya</p>
+<p align="center">(Sun 9th)- Movie w/ Sanjeev, Yuukki, and Yuna</p>
+
+### July 10th
+
+*
+
+
+
