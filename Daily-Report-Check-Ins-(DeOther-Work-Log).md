@@ -184,7 +184,7 @@
 
 ### July 10th
 
-*
+* I spent most of today attempting to install Unity on the Mac. Because Apple is very serious about security (as it should be), I ran into some issues when trying to install the right version of Unity. The main issue was that the version we are using for Unity is outdated, therefore Apple couldn't verify if the files had malicious code in them or not. Additionally, I still needed Admin privileges in order to download Unity itself. Once the admin issue was resolved, I was able to find and download the same version I need t run DeOther. I had already downloaded the folder shared by Mr. Ku, so it really all came down to how long it would take to install Unity. In the meantime, I decided to add another page to my Wiki on GitHub. This page's intent is as a guide for myself and others to use when running into Unity issues. Most of my other troubleshooting guides for my cyber classes are also on GitHub, so I figured it would be nice having all troubleshooting guides in the same place. 
 
 
 
