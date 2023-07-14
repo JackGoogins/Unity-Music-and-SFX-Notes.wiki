@@ -26,6 +26,8 @@
 
 * Today we got to discuss more in-depth what Miliverse, De-Other, and Plato School are doing and how they intertwine with each other. I’m very excited to work on whatever projects are coming my way, as they all sound interesting. We also got to know each other a little better when doing orientation and introductions, which was cool as we know each other's hobbies (more personable). The group in the morning also learned a new word/phrase 아침을 먹다, meaning eat breakfast. I had no idea how cool our campus/work area was and the walk with Yuna was insightful and very helpful. I can tell this is going to be a very tight-knit team and I’m very honored to have the privilege and chance to be a part of it. I’m looking forward to our first Expo tomorrow where I’ll get a chance to meet more people. See you tomorrow!
 
+<br><br><br>
+<h1 align="center">June Reports</h1>
 
 ### June 1st:
 
@@ -41,8 +43,6 @@
 <p align="center">(Sat 3rd Morn - Evening)- NextStep Cultural Experience</p>
 <p align="center">(Sat 3rd Night)- Street Food Dinner w/ Sanjeev, Yuuki, Emma, Emily, Quinn, Anya, & Mia
 <p align="center">(Sun 4th)- Music Market for Bass and Mall Exploration w/Sanjeev, Yuuki, Mia, & Anya</p>
-
-<h1 align="center">June Reports</h1>
 
 
 
@@ -157,7 +157,7 @@
 
 * Today I felt the best I’ve felt in weeks. The medicine I am taking has kicked in and I’m starting to feel like myself again. I started the day off by working on a test “visual” for one of the loops I created in case I have to present my loops again to anyone. It will give them something to look at instead of a blank screen. After that, I began a loop that I ended up scratching and deleting due to the fact I didn’t think it was good for the game. During lunch Yuuki and I had a conversation about his game. It looks like he will have to implement the sound effects I have into Unity himself. To help him out, I took the sound bites of cards that I had and exported them to different files. Unity takes mp3, wav, aif, and ogg files, so I exported each sound that way. I then sorted the 52 files into four folders with the file type so they’re easy to find. I also took Yuuki’s loop created and implemented casino background noises. It seems that his game will be done (possibly) first, therefore my focus will be on his game for the next bit of time. After the team meeting today, we have more of a straightforward vision for the next few weeks. I also have several tasks to prepare for next week, including mixing the ambient effects into the loops. I was able to edit Yuuki’’s loops using Adobe Audition, allowing me to put the ambient noise into the song. After some feedback from him, I was able to export three tracks to the different file types (with background noise, without background noise, just background noise). Monday I will begin working on Tucker’s loops and sound effects. I decided to break each day down next week to work on each game. This will hopefully allow me to be more productive and get things the developers need to be done efficiently/quickly. Finally, I made visuals for the loops I created so you can see where I'd ideally like the music to go.
 
-
+<br><br><br>
 <h1 align="center">July Reports</h1>
 
 
