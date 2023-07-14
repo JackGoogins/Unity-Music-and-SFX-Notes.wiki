@@ -23,7 +23,7 @@
 
 
 
-<h3 align="center">3rd / 4th Weekend:</h3>
+<h2 align="center">3rd / 4th Weekend:</h2>
 <p align="center">(Sat 3rd Morn - Evening)- NextStep Cultural Experience</p>
 <p align="center">(Sat 3rd Night)- Street Food Dinner w/ Sanjeev, Yuuki, Emma, Emily, Quinn, Anya, & Mia
 <p align="center">(Sun 4th)- Music Market for Bass and Mall Exploration w/Sanjeev, Yuuki, Mia, & Anya</p>
@@ -53,7 +53,7 @@
 * I apologize for how late this email is being sent. On Friday we had the opportunity to go to another expo. Before the expo, we met a woman from California who expressed interest in Plato School. The inside of the first expo had a beauty and health theme. We got to try a variety of foods including mangos and a vinaigrette. We didn’t spend too long there and eventually left around noon for lunch. After lunch, we headed to the environmental expo where I had a ton of fun. I was very fascinated by all of the ideas people had when it came to water, specifically when it came to cleaning water. There was a company that had a filter that would clean the water using the oxygen in the room. The device was tiny and cleaned a bottle of water and ink in less than a minute. There were also new ways to clean oil from water. I look forward to this week and I’ll see you tomorrow. This is the second loop I have written for DeOther, and this is a theme that I based on a piece of music I found online. I've decided to look more into video game loops that would play in games. It seems that Nintendo has solid music and loops that are helpful in terms of coming up with ideas. Thursday I plan on looking more into chord progressions and on Wednesday I look forward to possibly talking to sound design people. I look forward to seeing you either tomorrow or Thursday (whichever one happens first).  
 
 
-<h3 align="center">June 10th / 11th Weekend:</h3> 
+<h2 align="center">June 10th / 11th Weekend:</h2> 
 <p align="center">(Sat 10th)- Community Service Day w/ Titi + NextStep Program</p> 
 <p align="center">(Sun 11th)- Seoul Zoo w/ Titi, Anya, Sanjeev, & Yuuki</p>
 
@@ -111,7 +111,7 @@
 
 
 
-<h3 align="center"> June 24th / 25th Weekend:</h3>
+<h2 align="center"> June 24th / 25th Weekend:</h2>
 <p align="center">(Fri 23rd (Night-Sat Morn))- Korean Punk Band Crying Nut & “Nightlife” w/ Quinn Emma Mia</p>
 <p align="center">(Sat 24th Afternoon)-  Language Exchange sign up w/ Tucker, Yuna, Micah, & Charley</p> 
 <p align="center">** {Note: Language Exchange attendence every Mon. + Thurs. Evenings} **</p>
@@ -148,7 +148,7 @@
 
 
 
-<h3 align="center">July 1st / 2nd Weekend:</h3>
+<h2 align="center">July 1st / 2nd Weekend:</h2>
 <p align="center">(Sat 1st)- Aquarium and Lotteworld w/ Yuuki</p>
 <p align="center">(Sun 2nd Evening)- Bowling in Itaewon w/ Sanjeev, Charley, Anya, & Mia </p>
 <p align="center">(Sun 2nd Night)- Indian Dinner in Iteawon w/ Sanjeev, Charley, Anya, Mia, & Emma</p>
@@ -177,7 +177,7 @@
 
 * I am exhausted from last night, as we got back home at 2 am. 8 hours later, I am back and feeling a little more refreshed than I was when I left. On a side note, this building is a bit terrifying when all of the lights are turned off. It was nice coming back to a friendly-looking, brightly lit building. I spent today finishing up the remaining sound effects and attempting to get the repository to work on my laptop. I wasn’t originally going to be on Unity, but due to time, I will be using Unity to implement sound effects and loops. This will help us save time and while it’s not difficult to program SFX and music, I don’t have a ton else to do at the moment. Sadly, Unity once again didn’t work on my laptop. It caused my laptop to crash multiple times and overhead. On Monday, I plan on downloading Unity onto my Mac so I can work on it then. Until then, I’ll continue mastering and mixing the tracks. 
 
-<h3 align="center">July 8th / 9th Weekend:</h3>
+<h2 align="center">July 8th / 9th Weekend:</h2>
 <p align="center">(Fri 7th Night / Sat Morn)- Korean BBQ and Karaoke w/ Yuuki, Yuna, Sanjeev, Charley, Tucker, Quinn, Mia, Anya, & Gillian</p>
 <p align="center">(Sat 8th)- Culture Experience #2 w/ Nexstep Group (DMZ, Hyundai, Hongdae)</p>
 <p align="center">(Sat 8th Evening)- Dinner in Hongdae & exploring w/ Anya</p>
@@ -202,7 +202,7 @@ The weather was absolutely awful today, which made getting out of bed a bit toug
 
 ### June 14th:
 
-<h3 align="center">July 15th / 16th Weekend: FINAL WEEKEND IN KOREA</h3>
+<h2 align="center">July 15th / 16th Weekend: FINAL WEEKEND IN KOREA</h2>
 
 
 
