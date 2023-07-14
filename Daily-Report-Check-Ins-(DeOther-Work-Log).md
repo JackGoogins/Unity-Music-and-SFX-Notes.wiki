@@ -1,3 +1,17 @@
+<br>
+<h3 align="center">BEFORE YOU READ!!!: These are the people I work with and people who are in the NextStep program (from Chapman) with me for reference.</h3>
+<br>
+<h1 align="center">DeOther Team Members</h1>
+<p align="center">
+    <img width="1500" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/8a059189-157e-42ab-8e7c-e249b013a463" >
+</p>
+<br><br><br>
+<h1 align="center">Champan University</h1>
+<p align="center">
+    <img width="1500" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/42ebd7f0-919e-42d0-9d15-a550b31b338e" >
+</p>
+<br><br><br>
+
 <h1 align="center">May Reports</h1>
 
 ### May 29th: 
