@@ -216,7 +216,14 @@ The weather was absolutely awful today, which made getting out of bed a bit toug
 
 ### June 14th:
 
+* Today was another severely rainy day in Korea. Flooding in areas near our residency has gotten worse in both Korea and back home in Vermont. Fortunately for us, where we live and work hasn’t been affected too much. When I got to work, I booted up my computer and installed a software update it needed before I could do anything. This was something I'd been putting off for a bit, along with the log I needed to be filling out for school. The daily reports have helped me significantly, especially when it comes to looking back and seeing all of the progress and accomplishments I’ve made. My main focus today was ensuring everything sounded right on the trailer in terms of mixing and mastering. Dongwon came to the office today, which was a lovely surprise for what was such a gloomy day. He ate lunch with us and we all got to catch up. He gave me a recommendation on where to get glasses, something I need to do before I leave. After lunch, Charley and I spoke and he asked if I could help him create logos (app icons) for DeOther. I agreed to help, as I enjoy helping Charley and want to help make his work load lighter if possible. Before leaving, Kent checked in with us and told us what our gameplan would be for our final week. We have a very busy weekend ahead of us, but hopefully I will also be able to get some rest as well. 
+
 <h2 align="center">July 15th / 16th Weekend: FINAL WEEKEND IN KOREA</h2>
+<p align="center">(Sat 15th Mid Morn)- Glasses shopping and music marketNagwon Music Arcade shopping with Yuuki</p>
+<p align="center">(Sat 15th Afternoon)-  Year 2000 Event w/ Yuuki, Gillian, Quinn, Emma, & Emily</p>
+<p align="center">(Sat 15th Evening)-  Myeongdong Market, Dinner and Desert w/ Yuuki & Gillian</p>
+<p align="center">(Sun 16th)- Aquarium and Dinner at COEX w/ Sanjeev, Yuuki, Anya, Mia, Gillian, & Quinn</p>
+
 
 
 
