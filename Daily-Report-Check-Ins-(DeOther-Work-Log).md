@@ -6,7 +6,7 @@
     <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/8a059189-157e-42ab-8e7c-e249b013a463" >
 </p>
 <br><br><br>
-<h1 align="center">Champan University</h1>
+<h1 align="center">Chapman University</h1>
 <p align="center">
     <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/42ebd7f0-919e-42d0-9d15-a550b31b338e" >
 </p>
