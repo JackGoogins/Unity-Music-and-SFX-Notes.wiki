@@ -43,8 +43,9 @@
 <p align="center">(Sat 3rd Morn - Evening)- NextStep Cultural Experience</p>
 <p align="center">(Sat 3rd Night)- Street Food Dinner w/ Sanjeev, Yuuki, Emma, Emily, Quinn, Anya, & Mia
 <p align="center">(Sun 4th)- Music Market for Bass and Mall Exploration w/Sanjeev, Yuuki, Mia, & Anya</p>
-
-
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/0e883152-2613-4872-8241-7d9d905c4df7" >
+</p>
 
 ### June 5th Check-In:
 
@@ -66,12 +67,12 @@
 
 * I apologize for how late this email is being sent. On Friday we had the opportunity to go to another expo. Before the expo, we met a woman from California who expressed interest in Plato School. The inside of the first expo had a beauty and health theme. We got to try a variety of foods including mangos and a vinaigrette. We didn’t spend too long there and eventually left around noon for lunch. After lunch, we headed to the environmental expo where I had a ton of fun. I was very fascinated by all of the ideas people had when it came to water, specifically when it came to cleaning water. There was a company that had a filter that would clean the water using the oxygen in the room. The device was tiny and cleaned a bottle of water and ink in less than a minute. There were also new ways to clean oil from water. I look forward to this week and I’ll see you tomorrow. This is the second loop I have written for DeOther, and this is a theme that I based on a piece of music I found online. I've decided to look more into video game loops that would play in games. It seems that Nintendo has solid music and loops that are helpful in terms of coming up with ideas. Thursday I plan on looking more into chord progressions and on Wednesday I look forward to possibly talking to sound design people. I look forward to seeing you either tomorrow or Thursday (whichever one happens first).  
 
-
 <h2 align="center">June 10th / 11th Weekend:</h2> 
 <p align="center">(Sat 10th)- Community Service Day w/ Titi + NextStep Program</p> 
 <p align="center">(Sun 11th)- Seoul Zoo w/ Titi, Anya, Sanjeev, & Yuuki</p>
-
-
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/4d9fdfaa-896d-4f8a-acf5-24c74635b5f9" >
+</p>
 
 ### June 12th Daily Check-In:
 
@@ -90,6 +91,10 @@
 
 * Today I continued working on loops that could be used somewhere in the DeOther Universe. I'm beginning to try different styles, but also attempting to use ambient tones to sort of "drive" the loops forward. Part of the inspiration for today's loop came from soundtracks I heard other Metaverse companies playing yesterday. Additionally, some more inspiration came when listening to a band called M83. Last night I decided to take a short walk and chose to listen to them instead of my usual rock and roll (much easier on the ears). I noticed that often they use an arpeggiator to set up the tempo of a song vs just drums. They also use space to their advantage, which at times gives the song intensity as well as spots other instruments can bleed through. I also got the opportunity to speak to Yuuki, who is currently working on a regular poker game. While meeting I was able to grasp a better understanding of what he needed for sound and music for his mini-game. I now have ideas on what to create for small jingles and SFX. After lunch, we were introduced to Taehee Kim, who is a Business Development Manager and a representative from Xsolla. She informed us about what the business of NFTs looked like, and Kent helped prove that our business is not a scam. Before coming to Korea, I didn't have much interest in NFTs because I wasn't exposed to them as much. While it was something that came up from time to time in discussions, it wasn't something that I was 100% focused on. Every day I learn a little bit more about them and why they are an important asset to keep in mind. Micah later presented his custom card game to us, which was an incredibly clever game. Our professor Jonathan was also at the office visiting us to check out our workplace/work. I got a little more insight into sound ideas for Micah's mini-game which I'll implement soon. Finally, I completed my first draft that I am calling an official track for the game. My peers have said it is the best loop I've written so far and look forward to putting it somewhere in the game (more than likely the main title). Jonathan himself even commented and said it was fantastic and asked for a copy. I am looking forward to our trip tomorrow. See you in the morning!
 
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/d5832269-c8e9-468f-adbc-113fcf6100fd" >
+</p>
+
 ### June 16th (Friday): WEEKEND TRIP W/ KENT 
 
 * Last Friday and this weekend contained moments and memories that will last a lifetime. They had some of the most meaningful moments I’ve had on the trip so far. On Friday, the group departed early in the morning to kick start what would be a remarkable journey. Our first stop was to a pottery house, where we got to meet Kent’s friend who was a pottery master (a family trade). We got to have tea with each other and have small conversations before we got up to explore. Jeon and I for example had a lovely conversation about a wind turbine he invented. The area surrounding the place was stunning. Despite the heat, we were able to travel as far down the road as we could before having to return. It was around now that Dong Won joined us. After that, we said our goodbyes and continued down the road to another gorgeous spot for lunch. Lunch was a type of cold noodles (which hit the spot) and it was around now that everyone started interacting more. We spent a decent amount of time here before leaving to our next destination. The destination was a small cafe called Valley 2096. It’s an art gallery with some of the best ballpoint pen artwork I’ve ever seen. Outside there was a small river we all took pictures by. Inside we got cold drinks and after much confusion and reorganization, everyone was finally able to enjoy. The inside of the building was filled with cool objects, such as a clock made of gears and a table constructed from an old train track. We hit the road again and stopped at a bridge and cliff near Andong. Here we were able to walk around more, and Yuuki, Mrs O, and I spent time near the water where we got to meet a kitten named Butterfly. No one knows where Butterfly came from. Soon we left Butterfly and returned to the car where we would soon arrive in Andong. The place we stayed at was 500 years old and felt as if we had just gone back in time. When I visited Andong last, we didn’t spend a ton of time near the countryside due to the weather and some other complications. I have to say, it did feel like my soul was home again. Dong Won, Mrs. O, Yuuki, and myself split from the group to venture to Andong Hospital, the place I was born. I’m incredibly happy that I went to the hospital with the people that accompanied me (never thought I’d be happy to go to a hospital). We had a very pleasant visit and at one point, the three left me for a bit to give me some time to explore on my own (which I will not be discussing for this moment). It was an incredibly respectful thing to do, and I very much appreciated the gesture. Before leaving we went to the old building of the hospital and visited the floor I was supposedly born on. We took a few pictures by a window overlooking the city before I signed my name on the check-in sheet. We then left, only this time I left feeling happy and almost at ease (something I didn’t feel in 2018). I thanked Mrs. O and Dong Won for driving me here and told them it meant a lot they went out of their way to take me. They insisted it was no problem and an honor to be a part of my journey. Before dinner, we saw a mask and drum show, something I’ve seen before in Andong (we went to the Traditional Village) but never in full. The show was a lot of fun to watch. For dinner, we had Andong chicken, one of the best dishes I’ve had in Korea. I was able to talk more with Kent, Yeon, Yuuki, Dong Won, and Kent’s dad (who taught me that the hospital in Andong used to be the biggest one around). After dinner, we stopped at a convince store, got snacks and drinks, and went back for the night. We were then taught how to play a traditional Korean game. We played in two teams, one with myself, Yuuki, Tucker, Carol’s daughter, and Dong Won. The other team contained Sanjeev, Yuna, Mrs O, and Carol. Carol's daughter was extremely good at the game while the rest of us weren’t as good. By the end of the night, we were all laughing and having an amazing time. I knew that one thing this trip was going to do was bring everyone together. 
@@ -106,6 +111,10 @@
 ### June 19th (Monday - No Work)
 
 * Dinner / Networking Event with Titi and rest of the program | Desert in Area 
+
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/26bae4ed-47ad-4243-bfcb-e74b176472e9)" >
+</p>
 
 ### June 20th Check-In:
 
@@ -132,7 +141,11 @@
 <p align="center">(Sat 24th Evening)- Baseball Game Fundraiser + Networking Meet-Up w/ Tucker, Yuna, & Young 
 <p align="center">(Sat 24th Night)- Desert in Yeongdeungpo w/ Emma, Quinn, & Gillian</p>
 <p align="center">(Sun 25th)- Rest Day and Hongdaemun  with Anya & Mia</p>
+<br>
 
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/c643b5d2-684a-4f2a-abae-c64d0a0269ae" >
+</p>
 
 
 ### June 26th: 
@@ -160,13 +173,14 @@
 <br><br><br>
 <h1 align="center">July Reports</h1>
 
-
-
 <h2 align="center">July 1st / 2nd Weekend:</h2>
 <p align="center">(Sat 1st)- Aquarium and Lotteworld w/ Yuuki</p>
 <p align="center">(Sun 2nd Evening)- Bowling in Itaewon w/ Sanjeev, Charley, Anya, & Mia </p>
 <p align="center">(Sun 2nd Night)- Indian Dinner in Iteawon w/ Sanjeev, Charley, Anya, Mia, & Emma</p>
 
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/c6e24855-a7fa-4fa1-a8c7-d7d28de241bc" >
+</p>
 
 
 ### July 3rd: 
@@ -197,6 +211,10 @@
 <p align="center">(Sat 8th Evening)- Dinner in Hongdae & exploring w/ Anya</p>
 <p align="center">(Sun 9th)- Movie w/ Sanjeev, Yuukki, and Yuna</p>
 
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/43e600a9-97eb-41bb-b479-065b70ff5102" >
+</p>
+
 ### July 10th
 
 * I spent most of today attempting to install Unity on the Mac. Because Apple is very serious about security (as it should be), I ran into some issues when trying to install the right version of Unity. The main issue was that the version we are using for Unity is outdated, therefore Apple couldn't verify if the files had malicious code in them or not. Additionally, I still needed Admin privileges in order to download Unity itself. Once the admin issue was resolved, I was able to find and download the same version I need t run DeOther. I had already downloaded the folder shared by Mr. Ku, so it really all came down to how long it would take to install Unity. In the meantime, I decided to add another page to my Wiki on GitHub. This page's intent is as a guide for myself and others to use when running into Unity issues. Most of my other troubleshooting guides for my cyber classes are also on GitHub, so I figured it would be nice having all the troubleshooting guides in the same place. During a meeting before leaving, we found out we potentially have a trip to the National Congress/road trip starting Friday. While I wanted to stay to see my friends from Chapman one more weekend before leaving, I know that the trip with Kent will be a once-in-a-lifetime opportunity. 
@@ -223,8 +241,15 @@ The weather was absolutely awful today, which made getting out of bed a bit toug
 <p align="center">(Sat 15th Afternoon)-  Year 2000 Event w/ Yuuki, Gillian, Quinn, Emma, & Emily</p>
 <p align="center">(Sat 15th Evening)-  Myeongdong Market, Dinner and Desert w/ Yuuki & Gillian</p>
 <p align="center">(Sun 16th)- Aquarium and Dinner at COEX w/ Sanjeev, Yuuki, Anya, Mia, Gillian, & Quinn</p>
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/bea1f181-356a-4953-bd26-e2d6cb0fa853" >
+</p>
 
 ### July 17th:
-* Today is the start of our final week working at DeOther. It's been a crazy and wonderful experience working here and I'm proud of all that I accomplished. In the morning, Kent announced that Mr. Ku will be coming in tomorrow around 2 in order to help us finalize our game. The main goal for tomorrow is to get our game up to iOS's standards so we can submit the game itself to App Store. All of the music and loops are currently completed, as well as all of the sound effects for every mini-game. I spent the morning finishing up icon ideas for Charley, which will hopefully end up being the app's icon on a home screen. After doing some research (and based on prior knowledge), I decided it might be a good idea to design the icon in different ways. For example, I made an LBGTQ+ icon for the month of June as most apps will change their banners and icons in honor of Pride Month. Other special icons included ones for New Year's, Christmas, Halloween, etc. Dongwon was in the office today working on stuff for Plato School, and he kindly made me and the entire office a lunch of bacon and french toast. He stated that this was more than likely going to be the last time we see him, so he wanted to make us lunch. I (and the other interns) will miss Dongwon greatly, as he has been nothing but kind, helpful, and welcoming to us all since day one. It will be very sad having to say goodbye to him. After lunch, I returned to my desk and continued my work on the icons, and then eventually uploaded them to Google Drive. To be efficient, I ended up sorting and organizing the icons into holiday and non-holiday folders. 
+* Today is the start of our final week working at DeOther. It's been a crazy and wonderful experience working here and I'm proud of all that I accomplished. In the morning, Kent announced that Mr. Ku will be coming in tomorrow around 2 in order to help us finalize our game. The main goal for tomorrow is to get our game up to iOS's standards so we can submit the game itself to App Store. All of the music and loops are currently completed, as well as all of the sound effects for every mini-game. I spent the morning finishing up icon ideas for Charley, which will hopefully end up being the app's icon on a home screen. After doing some research (and based on prior knowledge), I decided it might be a good idea to design the icon in different ways. For example, I made an LBGTQ+ icon for the month of June as most apps will change their banners and icons in honor of Pride Month. Other special icons included ones for New Year's, Christmas, Halloween, etc. Dongwon was in the office today working on stuff for Plato School, and he kindly made me and the entire office a lunch of bacon and french toast. He stated that this was more than likely going to be the last time we see him, so he wanted to make us lunch. I (and the other interns) will miss Dongwon greatly, as he has been nothing but kind, helpful, and welcoming to us all since day one. It will be very sad having to say goodbye to him. After lunch, I returned to my desk and continued my work on the icons, and then eventually uploaded them to Google Drive. To be efficient, I ended up sorting and organizing the icons into holiday and non-holiday folders.
+
+<p align="center">
+    <img width="5000" src="https://github.com/JackGoogins/Unity-Music-and-SFX-Notes/assets/71233045/24a39f0e-2b44-4983-8a18-2f13fe2876e2" >
+</p>
 
 
