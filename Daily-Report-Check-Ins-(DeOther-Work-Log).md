@@ -224,6 +224,7 @@ The weather was absolutely awful today, which made getting out of bed a bit toug
 <p align="center">(Sat 15th Evening)-  Myeongdong Market, Dinner and Desert w/ Yuuki & Gillian</p>
 <p align="center">(Sun 16th)- Aquarium and Dinner at COEX w/ Sanjeev, Yuuki, Anya, Mia, Gillian, & Quinn</p>
 
-
+### July 17th:
+* Today is the start of our final week working at DeOther. It's been a crazy and wonderful experience working here and I'm proud of all that I accomplished. In the morning, Kent announced that Mr. Ku will be coming in tomorrow around 2 in order to help us finalize our game. The main goal for tomorrow is to get our game up to iOS's standards so we can submit the game itself to App Store. All of the music and loops are currently completed, as well as all of the sound effects for every mini-game. I spent the morning finishing up icon ideas for Charley, which will hopefully end up being the app's icon on a home screen. After doing some research (and based on prior knowledge), I decided it might be a good idea to design the icon in different ways. For example, I made an LBGTQ+ icon for the month of June as most apps will change their banners and icons in honor of Pride Month. Other special icons included ones for New Year's, Christmas, Halloween, etc. 
 
 
