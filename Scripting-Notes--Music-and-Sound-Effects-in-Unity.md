@@ -74,6 +74,8 @@ __To add an Audio Listener Component:__
 3. Call Audio source variable: (example below) 
 
  ```
+            // Source: https://www.youtube.com/watch?v=ln4ilSVR1Ug
+
             // Script #1: AudioExample Script 
             using System.Collections; 
             using System.Collections.Generic;
